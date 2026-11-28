@@ -1,0 +1,64 @@
+# Linki i zasoby
+
+[← Spis wiki](../index.md)
+
+Odnośniki historyczne mogą być nieaktywne; nie były testowane online. Trzy odnośniki do prywatnych paczek Sync.com nie są publikowane w wiki; pliki ćwiczeniowe należy pozyskać z własnego, uprawnionego dostępu. Adresy IOC projektu są zapisane bez aktywnych linków. Usunięto parametry śledzące z linku Amazon. Wskazane narzędzia do demonstracji spoofingu i sprzęt fizyczny omawiamy w kontekście legalnych testów.
+
+- <https://www.politykabezpieczenstwa.pl/pl/a/co-to-jest-system-edr>
+- <https://github.com/paralax/awesome-honeypots>
+- <https://pauljerimy.com/security-certification-roadmap/>
+- <https://www.amazon.pl/PortaPow-Bloker-danych-generacji-sztuki/dp/B00T0DW3F8>
+- <https://shop.flipperzero.one/>
+- <https://www.tindie.com/products/tehrabbitt/flipper-zero-ir-blaster/>
+- <https://sapsan-sklep.pl/collections/flipper-zero>
+- <https://sekurak.pl/wyciek-wrazliwych-danych-medycznych-oraz-osobowych-z-alab-laboratoria-mozna-sprawdzic-czy-twoje-dane-wyciekly/>
+- <https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/schtasks>
+- <https://eyal-segal.medium.com/the-powershell-windows-scheduled-task-cheat-sheet-f67cde58b799>
+- <https://mxtoolbox.com/SuperTool.aspx>
+- <https://www.snort.org/users/sign_up>
+- <https://temp-mail.org/en>
+- <https://learn.microsoft.com/en-us/azure/sentinel/>
+- <https://learn.microsoft.com/en-us/azure/sentinel/tutorial-respond-threats-playbook?tabs=LAC%2Cincidents>
+- <https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/bg-p/MicrosoftSentinelBlog>
+- <https://rodtrent.substack.com/p/must-learn-kql-part-1-tools-and-resources>
+- <https://www.youtube.com/watch?v=k-oVuQpjG3s>
+- <https://www.filmweb.pl/film/Inside-2023-10024515>
+- <https://www.ckcsolution.pl/czy-dozwolone-jest-montowanie-atrap-kamer/>
+- <https://www.youtube.com/watch?v=uqgyDsDvq_Y&t=128s>
+- <https://www.youtube.com/watch?v=6DiKUpAXBJ0>
+- <https://www.amazon.pl/Wytrych%C3%B3w-Wytrychy-Przezroczyste-Pocz%C4%85tkuj%C4%85cych-Profesjonalist%C3%B3w/dp/B07S3SXW2V>
+- <https://www.drawio.com/>
+- <https://nuclearducks.com/> — domena przykładowa do zapytań DNS
+- <https://zonetransfer.me/> — domena szkoleniowa do AXFR
+- <https://en.wikipedia.org/wiki/Bell%E2%80%93LaPadula_model>
+- <https://kc.mcafee.com/corporate/index?page=content&id=KB72755>
+- <https://regex101.com/>
+- <https://emkei.cz/>
+- <https://tools.ietf.org/pdf/rfc7208.pdf>
+- <https://mxtoolbox.com/EmailHeaders.aspx>
+- <https://www.eicar.org/?page_id=3950>
+- <https://www.virustotal.com/gui/home/upload>
+- <https://www.virustotal.com/gui/home>
+- <https://www.virustotal.com/gui/>
+- <https://www.clamav.net/downloads#otherversions>
+- <https://notepad-plus-plus.org/downloads>
+- <https://www.clamav.net/documents/upgrading-clamav>
+- <https://www.thebalance.com/the-10-biggest-data-breaches-that-affected-u-s-consumers-4570940>
+- <http://opendlp.googlecode.com>
+- <https://help.ubuntu.com>
+- <https://landscape.canonical.com>
+- <https://www.base64encode.org/>
+- <https://www.base64decode.org/>
+- <https://www.google.com/gmail/about/>
+- <https://www.snort.org/#get-started>
+- <http://docs.splunk.com>
+- <https://httpd.apache.org/docs/2.4/>
+- <https://start.paloaltonetworks.com/sign-up-for-community-edition.html>
+- <https://www.paloaltonetworks.com/legal/eula>
+- <https://shodan.io>
+- <https://en.wikipedia.org/wiki/Mirai_(malware)#Malware>
+- <https://en.wikipedia.org/wiki/Stuxnet>
+- <https://spectrum.ieee.org/telecom/security/the-real-story-of-stuxnet>
+- <https://diagrams.net>
+- <https://www.diagrams.net/>
+- <http://diagrams.net>

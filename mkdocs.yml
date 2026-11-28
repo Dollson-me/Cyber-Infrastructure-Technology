@@ -1,0 +1,97 @@
+site_name: Cyber Infrastructure & Technology — Blue Team
+docs_dir: docs
+theme: mkdocs
+nav:
+- Home: index.md
+- Learning Path: learning-path.md
+- Endpoint Security:
+  - Overview: 01-endpoint-security/index.md
+  - Endpoint Security — architektura i komponenty: 01-endpoint-security/endpoint-protection.md
+  - Antivirus, sygnatury, heurystyka i EDR: 01-endpoint-security/av-edr.md
+  - ClamAV, YARA, bazy sygnatur i allowlist: 01-endpoint-security/clamav-yara.md
+- Honeypots & Deception:
+  - Overview: 02-honeypots/index.md
+  - Honeypots — strategia, architektura, honeytokens: 02-honeypots/deception.md
+  - Dionaea, MHN, HoneyDrive i Valhala: 02-honeypots/products.md
+- Data Loss Prevention:
+  - Overview: 03-data-loss-prevention/index.md
+  - Data classification, kanały wycieku i DLP: 03-data-loss-prevention/dlp.md
+  - Regex i OpenDLP: 03-data-loss-prevention/regex-opendlp.md
+- Mail Security:
+  - Overview: 04-mail-security/index.md
+  - DNS, SMTP, POP3, IMAP: 04-mail-security/dns-mail-protocols.md
+  - SPF, DKIM, DMARC, spoofing i nagłówki: 04-mail-security/email-authentication.md
+  - Mail relay, MUA, MSA, MTA, MDA, sandbox i CDR: 04-mail-security/mail-relay.md
+- SIEM Introduction:
+  - Overview: 05-siem-introduction/index.md
+  - Threat, Asset, Vulnerability, Risk — SOC i NOC: 05-siem-introduction/risk-soc-noc.md
+  - SIEM — SIM, SEM, komponenty i przepływ logów: 05-siem-introduction/siem.md
+  - Splunk — architektura, logi i Windows Event ID: 05-siem-introduction/splunk-logs.md
+- Advanced SIEM:
+  - Overview: 06-advanced-siem/index.md
+  - SPL — wyszukiwanie logów, operatory i agregacja: 06-advanced-siem/spl-queries.md
+  - Log parsing i field extraction: 06-advanced-siem/parsing.md
+- SIEM & SOAR:
+  - Overview: 07-siem-soar/index.md
+  - Alerty, anomalie, baseline i dashboardy: 07-siem-soar/alerts-dashboards.md
+  - SOAR — Cortex XSOAR (Demisto), triage i playbook: 07-siem-soar/soar.md
+- IIoT & ICS:
+  - Overview: 08-iiot-ics/index.md
+  - IoT i IIoT — warstwy, zastosowania i ryzyko: 08-iiot-ics/iot.md
+  - OWASP IoT Top 10 i Industrial Control Systems: 08-iiot-ics/owasp-ics.md
+  - Firmware — analiza statyczna i emulacja: 08-iiot-ics/firmware.md
+- Physical Security:
+  - Overview: 09-physical-security/index.md
+  - Physical Security — warstwy, kontrola dostępu i nadzór: 09-physical-security/physical-security.md
+  - Zagrożenia fizyczne i zabezpieczenia: 09-physical-security/physical-threats.md
+- Secure Network Architecture:
+  - Overview: 10-secure-network-architecture/index.md
+  - People, Processes, Technology — bezpieczna architektura: 10-secure-network-architecture/ppt-architecture.md
+  - Segmentacja, Zero Trust, szyfrowanie i air gap: 10-secure-network-architecture/segmentation-encryption.md
+  - Disaster Recovery, backup, RAID i fault tolerance: 10-secure-network-architecture/disaster-recovery.md
+  - Ataki sieciowe, mitigacja i layered security: 10-secure-network-architecture/attacks-layered-security.md
+- Labs:
+  - Index: labs/index.md
+  - CIT-01-LS1 — Bypassing an Antivirus Application — test EICAR: labs/cit-01-ls1.md
+  - CIT-01-LS2 — ClamAV Portable Installation: labs/cit-01-ls2.md
+  - CIT-01-LS3 — Creating YARA Rules: labs/cit-01-ls3.md
+  - CIT-01-LS4 — Create a Whitelist Database — kontrola FP: labs/cit-01-ls4.md
+  - CIT-02-LS1 — Honeypot Placement: labs/cit-02-ls1.md
+  - CIT-02-LS2 — Set Up a Modern Honey Network (MHN): labs/cit-02-ls2.md
+  - CIT-02-LS3 — Valhala Honeypot: labs/cit-02-ls3.md
+  - CIT-03-LS1 — Data Leak Use Case: labs/cit-03-ls1.md
+  - CIT-03-LS2 — Regular Expression (Regex) Practice: labs/cit-03-ls2.md
+  - CIT-03-LS3 — OpenDLP Installation: labs/cit-03-ls3.md
+  - CIT-03-LS4 — Bypassing DLP — test widoczności kodowania: labs/cit-03-ls4.md
+  - CIT-04-LS1 — nslookup: labs/cit-04-ls1.md
+  - CIT-04-LS2 — Practice POP3 Commands: labs/cit-04-ls2.md
+  - CIT-04-LS3 — Email Spoofing & Email Headers: labs/cit-04-ls3.md
+  - CIT-05-LS1 — Environment Setup — pfSense: labs/cit-05-ls1.md
+  - CIT-05-LS2 — Snort Installation & Configuration: labs/cit-05-ls2.md
+  - CIT-05-LS3 — Splunk Deployment: labs/cit-05-ls3.md
+  - CIT-05-LS4 — Search Events — Snort → Splunk: labs/cit-05-ls4.md
+  - CIT-06-LS1 — Log Query: labs/cit-06-ls1.md
+  - CIT-06-LS2 — Log Parsing: labs/cit-06-ls2.md
+  - CIT-06-LS3 — Search Operators: labs/cit-06-ls3.md
+  - CIT-06-LS4 — Advanced Queries: labs/cit-06-ls4.md
+  - CIT-07-LS2 — Dashboards: labs/cit-07-ls2.md
+  - CIT-07-LS3 — Integrating Demisto in Splunk: labs/cit-07-ls3.md
+  - CIT-08-LS1 — Searching Shodan: labs/cit-08-ls1.md
+  - CIT-08-LS2 — Mirai Botnet Research: labs/cit-08-ls2.md
+  - CIT-08-LS3 — Stuxnet Worm Research: labs/cit-08-ls3.md
+  - CIT-08-LS4 — Analyzing Firmware: labs/cit-08-ls4.md
+  - CIT-09-LS1 — Securing a Home: labs/cit-09-ls1.md
+  - CIT-09-LS2 — Securing an Office Building: labs/cit-09-ls2.md
+  - CIT-09-LS3 — Securing a Military Facility: labs/cit-09-ls3.md
+  - CIT-10-LS1 — Get Familiar with diagrams.net: labs/cit-10-ls1.md
+  - CIT-10-LS2 — Drawing a Secure Topology: labs/cit-10-ls2.md
+  - CIT-10-LS3 — High-Level Analysis: labs/cit-10-ls3.md
+  - CIT-07-L1 — Creating Alerts (uzupełnienie): labs/cit-07-l1-alerts.md
+  - CIT-07-L4 — Creating a Playbook (uzupełnienie): labs/cit-07-l4-playbook.md
+- Final Project: projects/cit-final-project.md
+- Reference:
+  - Command Reference: reference/commands.md
+  - Protokoły i porty: reference/protocols-ports.md
+  - Narzędzia: reference/tools.md
+  - Słownik: reference/glossary.md
+  - Linki: reference/resources.md
