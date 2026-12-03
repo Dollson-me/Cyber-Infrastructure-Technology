@@ -64,7 +64,11 @@ qemu-system-arm -M virt-2.9 \
 ```
 
 `-M` wybiera model maszyny, `-kernel` plik jądra, `-no-reboot` nie restartuje go po reboocie, `-nographic` konsola tekstowa, `-netdev user` emulowany NAT, `hostfwd` przekierowuje 8080 hosta na 80 gościa, `-device` definiuje wirtualny NIC, `-append` parametry jądra. Pierwotne polecenie miało dodatkowy `-device virtio-net-pci` bez przypisania backendu; uproszczono do jednego NIC.
+
 2. Poczekaj około minuty, Enter. Sprawdź sieć (`ip a`), adres gościa przykładowo 10.0.2.15/24. Sprawdź `/etc/shadow` w kontrolowanej emulacji; pusty hash root oznacza brak hasła. Nie publikuj prawdziwych hashy.
+
 3. Otwórz `http://localhost:8080` — firewall może blokować dostęp. W ćwiczeniu czasowo zatrzymano firewall w emulatorze poleceniem `/etc/init.d/firewall stop`. Jeżeli odtwarzasz historyczny lab, wykonuj to wyłącznie przy izolacji i przekierowaniu na loopback; bezpieczniej dopuścić tylko ruch zarządzający z hosta.
+
 4. LuCI → Login → root, hasło puste w świeżym obrazie → Go to password configuration. Ustaw nowe mocne hasło, potwierdź, pozostaw SSH według ustawień labu → Save & Apply, poczekaj do 30 sekund. W konsoli można też użyć `passwd`.
+
 5. `cat /etc/shadow` — sprawdź, że hash dla root nie jest pusty. Ponownie włącz firewall, usuń przekierowanie i zatrzymaj emulator po teście. Cel: wykrycie niezabezpieczonego domyślnego obrazu i hardening, nie uzyskanie dostępu do realnego urządzenia.
