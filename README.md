@@ -7,24 +7,21 @@ Cyber Infrastructure & Technology — baza wiedzy Blue Team: ochrona endpointów
 ## Nawigacja
 
 - [Learning Path](LEARNING-PATH.md)
-- [Pełny indeks wiki](docs/index.md)
-- [Laboratoria](docs/labs/index.md)
-- [Final Project](docs/projects/cit-final-project.md)
+  
+## Knowledge Base 
 
-## Działy
+1. [Endpoint Security](docs/01-endpoint-security/index.md)
+2. [Honeypots & Deception](docs/02-honeypots/index.md)
+3. [Data Loss Prevention](docs/03-data-loss-prevention/index.md)
+4. [Mail Security](docs/04-mail-security/index.md)
+5. [SIEM Introduction](docs/05-siem-introduction/index.md)
+6. [Advanced SIEM](docs/06-advanced-siem/index.md)
+7. [SIEM & SOAR](docs/07-siem-soar/index.md)
+8. [IIoT & ICS](docs/08-iiot-ics/index.md)
+9. [Physical Security](docs/09-physical-security/index.md)
+10. [Secure Network Architecture](docs/10-secure-network-architecture/index.md)
 
-- [Endpoint Security](docs/01-endpoint-security/index.md)
-- [Honeypots & Deception](docs/02-honeypots/index.md)
-- [Data Loss Prevention](docs/03-data-loss-prevention/index.md)
-- [Mail Security](docs/04-mail-security/index.md)
-- [SIEM Introduction](docs/05-siem-introduction/index.md)
-- [Advanced SIEM](docs/06-advanced-siem/index.md)
-- [SIEM & SOAR](docs/07-siem-soar/index.md)
-- [IIoT & ICS](docs/08-iiot-ics/index.md)
-- [Physical Security](docs/09-physical-security/index.md)
-- [Secure Network Architecture](docs/10-secure-network-architecture/index.md)
-
-## Laboratoria
+## [Laboratoria](docs/labs/index.md)
 
 - [CIT-01-LS1 — Bypassing an Antivirus Application — test EICAR](docs/labs/cit-01-ls1.md)
 - [CIT-01-LS2 — ClamAV Portable Installation](docs/labs/cit-01-ls2.md)
@@ -65,16 +62,19 @@ Cyber Infrastructure & Technology — baza wiedzy Blue Team: ochrona endpointów
 
 - [CIT-07-L1 — Creating Alerts (uzupełnienie)](docs/labs/cit-07-l1-alerts.md)
 - [CIT-07-L4 — Creating a Playbook (uzupełnienie)](docs/labs/cit-07-l4-playbook.md)
-
 CIT-04-L4 (Email Headers) jest częścią CIT-04-LS3.
+
+## Final Project
+
+[Final Project](docs/projects/cit-final-project.md)
 
 ## Reference
 
 - [Command Reference](docs/reference/commands.md)
-- [Protokoły i porty](docs/reference/protocols-ports.md)
-- [Narzędzia](docs/reference/tools.md)
-- [Słownik](docs/reference/glossary.md)
-- [Linki](docs/reference/resources.md)
+- [Glossary](docs/reference/glossary.md)
+- [Protocols & Ports](docs/reference/protocols-ports.md)
+- [Tools & Software](docs/reference/tools.md)
+- [Resources](docs/reference/resources.md)
 
 ## Programy, narzędzia i platformy
 
@@ -90,78 +90,3 @@ CIT-04-L4 (Email Headers) jest częścią CIT-04-LS3.
 | Projekt i infrastruktura | Oracle VM VirtualBox, Guest Additions, diagrams.net / Draw.io, Ubuntu, Windows, Chrome, Firefox |
 | Dodatkowe narzędzia i sprzęt | Flipper Zero, Flipper Zero IR blaster, PortaPow USB data blocker, kamery CCTV, RFID, kontrola biometryczna, zamki, wytrychy (temat ochrony fizycznej), Zoom, Hackcampus, CYWAR |
 
-## Linki i materiały dodatkowe
-
-Odnośniki historyczne mogą być nieaktywne; nie były testowane online. Trzy odnośniki do prywatnych paczek Sync.com nie są publikowane w wiki; pliki ćwiczeniowe należy pozyskać z własnego, uprawnionego dostępu. Adresy IOC projektu są zapisane bez aktywnych linków. Usunięto parametry śledzące z linku Amazon. Wskazane narzędzia do demonstracji spoofingu i sprzęt fizyczny omawiamy w kontekście legalnych testów.
-
-- <https://www.politykabezpieczenstwa.pl/pl/a/co-to-jest-system-edr>
-- <https://github.com/paralax/awesome-honeypots>
-- <https://pauljerimy.com/security-certification-roadmap/>
-- <https://www.amazon.pl/PortaPow-Bloker-danych-generacji-sztuki/dp/B00T0DW3F8>
-- <https://shop.flipperzero.one/>
-- <https://www.tindie.com/products/tehrabbitt/flipper-zero-ir-blaster/>
-- <https://sapsan-sklep.pl/collections/flipper-zero>
-- <https://sekurak.pl/wyciek-wrazliwych-danych-medycznych-oraz-osobowych-z-alab-laboratoria-mozna-sprawdzic-czy-twoje-dane-wyciekly/>
-- <https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/schtasks>
-- <https://eyal-segal.medium.com/the-powershell-windows-scheduled-task-cheat-sheet-f67cde58b799>
-- <https://mxtoolbox.com/SuperTool.aspx>
-- <https://www.snort.org/users/sign_up>
-- <https://temp-mail.org/en>
-- <https://learn.microsoft.com/en-us/azure/sentinel/>
-- <https://learn.microsoft.com/en-us/azure/sentinel/tutorial-respond-threats-playbook?tabs=LAC%2Cincidents>
-- <https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/bg-p/MicrosoftSentinelBlog>
-- <https://rodtrent.substack.com/p/must-learn-kql-part-1-tools-and-resources>
-- <https://www.youtube.com/watch?v=k-oVuQpjG3s>
-- <https://www.filmweb.pl/film/Inside-2023-10024515>
-- <https://www.ckcsolution.pl/czy-dozwolone-jest-montowanie-atrap-kamer/>
-- <https://www.youtube.com/watch?v=uqgyDsDvq_Y&t=128s>
-- <https://www.youtube.com/watch?v=6DiKUpAXBJ0>
-- <https://www.amazon.pl/Wytrych%C3%B3w-Wytrychy-Przezroczyste-Pocz%C4%85tkuj%C4%85cych-Profesjonalist%C3%B3w/dp/B07S3SXW2V>
-- <https://www.drawio.com/>
-- <https://nuclearducks.com/> — domena przykładowa do zapytań DNS
-- <https://zonetransfer.me/> — domena szkoleniowa do AXFR
-- <https://en.wikipedia.org/wiki/Bell%E2%80%93LaPadula_model>
-- <https://kc.mcafee.com/corporate/index?page=content&id=KB72755>
-- <https://regex101.com/>
-- <https://emkei.cz/>
-- <https://tools.ietf.org/pdf/rfc7208.pdf>
-- <https://mxtoolbox.com/EmailHeaders.aspx>
-- <https://www.eicar.org/?page_id=3950>
-- <https://www.virustotal.com/gui/home/upload>
-- <https://www.virustotal.com/gui/home>
-- <https://www.virustotal.com/gui/>
-- <https://www.clamav.net/downloads#otherversions>
-- <https://notepad-plus-plus.org/downloads>
-- <https://www.clamav.net/documents/upgrading-clamav>
-- <https://www.thebalance.com/the-10-biggest-data-breaches-that-affected-u-s-consumers-4570940>
-- <http://opendlp.googlecode.com>
-- <https://help.ubuntu.com>
-- <https://landscape.canonical.com>
-- <https://www.base64encode.org/>
-- <https://www.base64decode.org/>
-- <https://www.google.com/gmail/about/>
-- <https://www.snort.org/#get-started>
-- <http://docs.splunk.com>
-- <https://httpd.apache.org/docs/2.4/>
-- <https://start.paloaltonetworks.com/sign-up-for-community-edition.html>
-- <https://www.paloaltonetworks.com/legal/eula>
-- <https://shodan.io>
-- <https://en.wikipedia.org/wiki/Mirai_(malware)#Malware>
-- <https://en.wikipedia.org/wiki/Stuxnet>
-- <https://spectrum.ieee.org/telecom/security/the-real-story-of-stuxnet>
-- <https://diagrams.net>
-- <https://www.diagrams.net/>
-- <http://diagrams.net>
-
-## Uruchomienie dokumentacji lokalnie (opcjonalne)
-
-Wiki działa bezpośrednio na GitHubie. Dodatkowo można uruchomić MkDocs w katalogu repozytorium:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install mkdocs
-mkdocs serve
-```
-
-Nie publikuj rzeczywistych danych logowania, licencji, API keys, prywatnych paczek ani danych z własnego SOC. Dane dostępowe opisane w labach są przykładowe.
